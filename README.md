@@ -11,6 +11,9 @@
   <a href="https://linkedin.com/in/amirul-nur-cahyo-a88485322">
     <img src="https://img.shields.io/badge/LinkedIn-Amirul%20Nur%20Cahyo-00e676?style=flat-square&labelColor=0a1510" alt="LinkedIn" />
   </a>
+  <a href="https://instagram.com/mirrnc_">
+    <img src="https://img.shields.io/badge/Instagram-%40mirrnc__-00e676?style=flat-square&labelColor=0a1510" alt="Instagram" />
+  </a>
   <a href="mailto:nurcahyoamirul@gmail.com">
     <img src="https://img.shields.io/badge/Email-nurcahyoamirul%40gmail.com-00e676?style=flat-square&labelColor=0a1510" alt="Email" />
   </a>

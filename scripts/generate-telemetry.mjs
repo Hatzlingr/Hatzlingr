@@ -13,10 +13,33 @@ const HEADERS = {
 
 const LANG_COLORS = ["#00e676", "#39ff88", "#10b981", "#34d399", "#6ee7b7"];
 
-// Per-repo byte caps keep a single large static HTML site or notebook JSON
-// from drowning out the rest of the codebase's real languages.
+// Per-repo byte cap keeps a single huge repo from drowning out others.
 const DEFAULT_BYTE_CAP = 120_000;
-const NOTEBOOK_BYTE_CAP = 25_000;
+
+// Exclude markup, stylesheets, templates, data, and notebook formats so only
+// actual programming languages appear in telemetry.
+const NON_PROGRAMMING_LANGUAGES = new Set([
+  "HTML",
+  "CSS",
+  "SCSS",
+  "Sass",
+  "Less",
+  "Blade",
+  "Jupyter Notebook",
+  "Markdown",
+  "JSON",
+  "YAML",
+  "TOML",
+  "XML",
+  "SVG",
+  "Dockerfile",
+  "Makefile",
+  "Batchfile",
+  "Shell",
+  "PowerShell",
+  "Rich Text Format",
+  "Text",
+]);
 
 function escapeXml(str) {
   return String(str)
@@ -70,9 +93,8 @@ async function fetchLanguagesForRepos(repos) {
     for (const langMap of results) {
       for (const [lang, rawBytes] of Object.entries(langMap)) {
         if (!rawBytes || rawBytes <= 0) continue;
-        const cap =
-          lang === "Jupyter Notebook" ? NOTEBOOK_BYTE_CAP : DEFAULT_BYTE_CAP;
-        const weighted = Math.min(rawBytes, cap);
+        if (NON_PROGRAMMING_LANGUAGES.has(lang)) continue;
+        const weighted = Math.min(rawBytes, DEFAULT_BYTE_CAP);
         totals.set(lang, (totals.get(lang) || 0) + weighted);
       }
     }
