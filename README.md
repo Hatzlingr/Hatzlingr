@@ -40,4 +40,5 @@ Informatics Engineering student at **Universitas Sriwijaya**, curious about how 
 | **Web Development** | `Next.js` `React` `TypeScript` `JavaScript` `Tailwind CSS` `Laravel` `PHP` `Node.js` `MySQL` `Supabase` |
 | **AI & Data** | `Python` `Scikit-Learn` `Flask` `Streamlit` `NumPy` `Pandas` |
 | **Security & Systems** | `Linux CLI` `Kali Linux` `Wireshark` `Wazuh SIEM` `Networking` |
-| **Game Dev & Tools** | `Godot Engine` `GDScript` `Blender` `Git` `Docker` `Microsoft Azure` `Vercel` |
+| **Game Development** | `Godot Engine` `GDScript` `Blender` |
+| **Tools & Cloud** | `Git` `Docker` `Microsoft Azure` `Vercel` |
