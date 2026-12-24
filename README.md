@@ -18,23 +18,23 @@
 
 ---
 
-Informatics Engineering student at **Universitas Sriwijaya**, curious about how systems are built and how they break. I build web applications, explore AI and machine learning, learn cybersecurity, and make games in Godot. Full project breakdowns live at **[mirrdev.tech](https://mirrdev.tech)**.
+Informatics Engineering student at **Universitas Sriwijaya**, curious about how systems are built and how they break. I learn by building web apps, machine learning tools, automation scripts, and games. Full portfolio and project breakdowns live at **[mirrdev.tech](https://mirrdev.tech)**.
+
+### Currently Exploring
+
+- Building cleaner full-stack web apps with TypeScript, Next.js, and Laravel
+- Applying classical machine learning and pattern recognition to real datasets
+- Digging deeper into Linux systems, cybersecurity fundamentals, and Godot game dev
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hatzlingr/Hatzlingr/output/telemetry.svg" alt="GitHub Telemetry" width="100%" />
+</p>
 
 ### Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,php,laravel,nodejs,mysql,supabase&theme=dark" alt="Web stack" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,flask,sklearn,linux,godot,blender,git,docker,azure,vercel&theme=dark" alt="AI, Game, and Tools stack" />
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hatzlingr/Hatzlingr/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hatzlingr/Hatzlingr/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Hatzlingr/Hatzlingr/output/github-snake-dark.svg" width="100%" />
-  </picture>
-</p>
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **Web Development** | `Next.js` `React` `TypeScript` `JavaScript` `Tailwind CSS` `Laravel` `PHP` `Node.js` `MySQL` `Supabase` |
+| **AI & Data** | `Python` `Scikit-Learn` `Flask` `Streamlit` `NumPy` `Pandas` |
+| **Security & Systems** | `Linux CLI` `Kali Linux` `Wireshark` `Wazuh SIEM` `Networking` |
+| **Game Dev & Tools** | `Godot Engine` `GDScript` `Blender` `Git` `Docker` `Microsoft Azure` `Vercel` |
