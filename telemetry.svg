@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 204" width="880" height="204" fill="none" role="img" aria-label="GitHub Telemetry for Hatzlingr">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" stroke="#123a27" stroke-width="0.7" stroke-opacity="0.32" />
+    </pattern>
+    <radialGradient id="glow" cx="84%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#00e676" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#050807" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="878" height="202" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #00e676;
+      letter-spacing: 0.08em;
+    }
+    .meta {
+      font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #91a99a;
+    }
+    .metric-label {
+      font: 400 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #91a99a;
+    }
+    .metric-val {
+      font: 600 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #e8f5ec;
+    }
+    .metric-val-accent {
+      font: 600 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #39ff88;
+    }
+    .section-title {
+      font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #91a99a;
+      letter-spacing: 0.08em;
+    }
+    .lang-name {
+      font: 500 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #e8f5ec;
+    }
+    .lang-pct {
+      font: 400 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #91a99a;
+    }
+    .bar-fill {
+      animation: growBar 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @keyframes growBar {
+      from { transform: scaleX(0); opacity: 0.3; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar-fill { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="880" height="204" fill="#050807" />
+    <rect x="0" y="0" width="880" height="204" fill="url(#grid)" />
+    <rect x="0" y="0" width="880" height="204" fill="url(#glow)" />
+
+    <!-- Header Row -->
+    <text x="44" y="34" class="eyebrow">// GITHUB TELEMETRY</text>
+    <text x="836" y="34" text-anchor="end" class="meta">Updated 2027-01-02 UTC</text>
+    <line x1="44" y1="46" x2="836" y2="46" stroke="#123a27" stroke-width="1" stroke-opacity="0.7" />
+
+    <!-- Left Column: Summary Metrics -->
+    <rect x="44" y="64" width="132" height="54" rx="10" fill="#0a1510" stroke="#123a27" stroke-width="1" />
+    <text x="58" y="83" class="metric-label">Owned Repos</text>
+    <text x="58" y="108" class="metric-val">22</text>
+
+    <rect x="188" y="64" width="132" height="54" rx="10" fill="#0a1510" stroke="#123a27" stroke-width="1" />
+    <text x="202" y="83" class="metric-label">Languages</text>
+    <text x="202" y="108" class="metric-val">5</text>
+
+    <rect x="44" y="128" width="276" height="54" rx="10" fill="#0a1510" stroke="#123a27" stroke-width="1" />
+    <text x="58" y="147" class="metric-label">Public Commits (12 mo)</text>
+    <text x="58" y="172" class="metric-val-accent">206</text>
+
+    <!-- Vertical Divider -->
+    <line x1="346" y1="62" x2="346" y2="182" stroke="#123a27" stroke-width="1" stroke-opacity="0.75" />
+
+    <!-- Right Column: Top Languages -->
+    <text x="372" y="66" class="section-title">TOP LANGUAGES</text>
+    
+      <g>
+        <text x="372" y="86" class="lang-name">TypeScript</text>
+        <rect x="498" y="77" width="264" height="8" rx="4" fill="#0d1b13" stroke="#123a27" stroke-width="0.8" />
+        <rect x="498" y="77" width="264" height="8" rx="4" fill="#00e676" class="bar-fill" style="transform-origin: 498px 81px; animation-delay: 0.00s;" />
+        <text x="836" y="86" text-anchor="end" class="lang-pct">44.8%</text>
+      </g>
+      <g>
+        <text x="372" y="109" class="lang-name">PHP</text>
+        <rect x="498" y="100" width="264" height="8" rx="4" fill="#0d1b13" stroke="#123a27" stroke-width="0.8" />
+        <rect x="498" y="100" width="143" height="8" rx="4" fill="#39ff88" class="bar-fill" style="transform-origin: 498px 104px; animation-delay: 0.08s;" />
+        <text x="836" y="109" text-anchor="end" class="lang-pct">24.2%</text>
+      </g>
+      <g>
+        <text x="372" y="132" class="lang-name">Python</text>
+        <rect x="498" y="123" width="264" height="8" rx="4" fill="#0d1b13" stroke="#123a27" stroke-width="0.8" />
+        <rect x="498" y="123" width="74" height="8" rx="4" fill="#10b981" class="bar-fill" style="transform-origin: 498px 127px; animation-delay: 0.16s;" />
+        <text x="836" y="132" text-anchor="end" class="lang-pct">12.5%</text>
+      </g>
+      <g>
+        <text x="372" y="155" class="lang-name">JavaScript</text>
+        <rect x="498" y="146" width="264" height="8" rx="4" fill="#0d1b13" stroke="#123a27" stroke-width="0.8" />
+        <rect x="498" y="146" width="60" height="8" rx="4" fill="#34d399" class="bar-fill" style="transform-origin: 498px 150px; animation-delay: 0.24s;" />
+        <text x="836" y="155" text-anchor="end" class="lang-pct">10.1%</text>
+      </g>
+      <g>
+        <text x="372" y="178" class="lang-name">Java</text>
+        <rect x="498" y="169" width="264" height="8" rx="4" fill="#0d1b13" stroke="#123a27" stroke-width="0.8" />
+        <rect x="498" y="169" width="50" height="8" rx="4" fill="#6ee7b7" class="bar-fill" style="transform-origin: 498px 173px; animation-delay: 0.32s;" />
+        <text x="836" y="178" text-anchor="end" class="lang-pct">8.4%</text>
+      </g>
+  </g>
+
+  <rect x="1" y="1" width="878" height="202" rx="16" stroke="#123a27" stroke-width="1.2" />
+</svg>
